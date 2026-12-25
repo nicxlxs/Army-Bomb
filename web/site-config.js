@@ -21,7 +21,13 @@ window.SITE = {
       giant: "JUNGKOOK", tagline: "Golden maknae, voz de oro y corazón de conejito.",
       chips: ["BTS", "Golden", "Seven", "Standing Next to You"],
       bg1: "#F9B4CF", bg2: "#C9508F", ink: "#3C0F2A", accent: "#FFF0F6",
-      photos: []
+      /* `pos` = qué parte de la foto queda visible en el marco ("x% y%") */
+      photos: [
+        { src: "assets/photos/jungkook/1.jpg" },
+        { src: "assets/photos/jungkook/2.jpg", pos: "50% 12%" },
+        { src: "assets/photos/jungkook/3.jpg", pos: "50% 30%" },
+        { src: "assets/photos/jungkook/4.jpg", pos: "50% 12%" }
+      ]
     },
     {
       id: "humbe", title: "HUMBE", mark: "H", kanji: "♪",

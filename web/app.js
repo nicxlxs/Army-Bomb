@@ -292,9 +292,11 @@
     } else {
       const n = Math.max(3, Math.min(5, u.photos.length || 3));
       const photos = Array.from({ length: n }, (_, k) => {
-        const src = u.photos[k];
+        const item = u.photos[k];
+        const src = item && (item.src || item);
+        const pos = item && item.pos ? ` style="object-position:${item.pos}"` : ''; // encuadre: "x% y%"
         const inner = src
-          ? `<img src="${src}" alt="${u.title}" loading="lazy" draggable="false">`
+          ? `<img src="${src}" alt="${u.title}" loading="lazy" draggable="false"${pos}>`
           : `<div class="fill"><div>${u.mark}<small>${k === 0 ? 'tu foto aquí' : u.title}</small></div></div>`;
         return `<div class="ph" data-k="${k}">${inner}</div>`;
       }).join('');
