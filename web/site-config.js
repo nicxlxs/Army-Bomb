@@ -46,7 +46,12 @@ window.SITE = {
       giant: "HIELO", tagline: "Rompiendo el hielo: poco a poco, sin apuro.",
       chips: ["Anime", "Rompiendo el hielo"],
       bg1: "#DCEBFA", bg2: "#F2A9C6", ink: "#2B2350", accent: "#FFFFFF",
-      photos: []
+      photos: [
+        { src: "assets/photos/koori/1.jpg", pos: "50% 30%" },
+        { src: "assets/photos/koori/2.jpg", pos: "50% 30%" },
+        { src: "assets/photos/koori/3.jpg", fit: "contain" },
+        { src: "assets/photos/koori/4.jpg" }
+      ]
     },
     {
       id: "kusuriya", title: "Kusuriya no Hitorigoto", mark: "薬", kanji: "薬屋のひとりごと",
@@ -72,7 +77,12 @@ window.SITE = {
       giant: "PONYO", tagline: "Ponyo en el acantilado: mar, jamón y magia.",
       chips: ["Studio Ghibli", "Película"],
       bg1: "#FFB9B3", bg2: "#6FB7E8", ink: "#2A1A3D", accent: "#FFF5E1",
-      photos: []
+      photos: [
+        { src: "assets/photos/ponyo/1.jpg", pos: "50% 35%" },
+        { src: "assets/photos/ponyo/2.jpg" },
+        { src: "assets/photos/ponyo/3.jpg", fit: "contain" },
+        { src: "assets/photos/ponyo/4.jpg" }
+      ]
     },
     {
       id: "valorant", title: "Valorant", mark: "V", kanji: "VALORANT",
