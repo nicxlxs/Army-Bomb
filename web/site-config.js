@@ -70,7 +70,12 @@ window.SITE = {
       giant: "TODOKE", tagline: "De mí para ti: lo que se siente, aunque cueste decirlo.",
       chips: ["Anime", "Sawako", "De mí para ti"],
       bg1: "#FFE3EC", bg2: "#F6A5BF", ink: "#4A1A33", accent: "#F4FFE8",
-      photos: []
+      photos: [
+        { src: "assets/photos/todoke/1.jpg" },
+        { src: "assets/photos/todoke/2.jpg" },
+        { src: "assets/photos/todoke/3.jpg" },
+        { src: "assets/photos/todoke/4.jpg", fit: "contain" }
+      ]
     },
     {
       id: "ponyo", title: "Ponyo", mark: "🐟", kanji: "崖の上のポニョ",
