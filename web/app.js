@@ -295,8 +295,11 @@
         const item = u.photos[k];
         const src = item && (item.src || item);
         const pos = item && item.pos ? ` style="object-position:${item.pos}"` : ''; // encuadre: "x% y%"
+        const img = `<img src="${src}" alt="${u.title}" loading="lazy" draggable="false"`;
         const inner = src
-          ? `<img src="${src}" alt="${u.title}" loading="lazy" draggable="false"${pos}>`
+          ? (item.fit === 'contain'
+              ? `<div class="imwrap" style="background-image:url('${src}')">${img} style="object-fit:contain"></div>` // foto apaisada completa
+              : `${img}${pos}>`)
           : `<div class="fill"><div>${u.mark}<small>${k === 0 ? 'tu foto aquí' : u.title}</small></div></div>`;
         return `<div class="ph" data-k="${k}">${inner}</div>`;
       }).join('');
