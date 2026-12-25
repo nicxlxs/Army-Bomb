@@ -1,3 +1,3 @@
 __pycache__/
-# copia local del video; la versión que usa la web está en web/assets/tulips.mp4
-tulip_bouquet.mp4
+# videos generados (el que usa la web vive en web/assets/tulips.mp4)
+art/output/*.mp4

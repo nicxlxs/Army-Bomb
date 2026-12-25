@@ -8,6 +8,8 @@ import numpy as np
 import pygame
 
 
+OUTPUT = Path(__file__).resolve().parent / "output"
+
 WIDTH, HEIGHT = 1080, 1920
 BACKGROUND = (0, 0, 0)
 SEED = 7
@@ -819,7 +821,8 @@ def main() -> None:
         pygame.display.set_mode((1, 1), pygame.HIDDEN)
         print("Görsel çiziliyor...")
         image = Painter(WIDTH, HEIGHT).draw()
-        path = Path(__file__).with_suffix(".png")
+        OUTPUT.mkdir(exist_ok=True)
+        path = OUTPUT / "daisy_bouquet.png"
         pygame.image.save(image, str(path))
         print(f"Kaydedildi: {path}")
         pygame.display.set_caption(f"{path.name} - kapatmak için Esc")
