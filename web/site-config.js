@@ -34,7 +34,12 @@ window.SITE = {
       giant: "HUMBE", tagline: "Una voz que se queda dando vueltas en la cabeza.",
       chips: ["Cantante", "Canciones favoritas"],
       bg1: "#F4D2D8", bg2: "#D58EA2", ink: "#47182B", accent: "#FFF6EF",
-      photos: []
+      photos: [
+        { src: "assets/photos/humbe/1.jpg", pos: "50% 35%" },
+        { src: "assets/photos/humbe/2.jpg" },
+        { src: "assets/photos/humbe/3.jpg", pos: "50% 20%" },
+        { src: "assets/photos/humbe/4.jpg", pos: "50% 30%" }
+      ]
     },
     {
       id: "koori", title: "Kōri no Jōheki", mark: "氷", kanji: "氷の城壁",
@@ -48,7 +53,12 @@ window.SITE = {
       giant: "MAOMAO", tagline: "Los diarios de la boticaria. Mao Mao y sus misterios.",
       chips: ["Anime", "Mao Mao", "Los diarios de la boticaria"],
       bg1: "#EBC3C3", bg2: "#B9677E", ink: "#33121F", accent: "#EAF2DC",
-      photos: []
+      photos: [
+        { src: "assets/photos/kusuriya/1.jpg" },
+        { src: "assets/photos/kusuriya/2.jpg" },
+        { src: "assets/photos/kusuriya/3.jpg", pos: "50% 25%" },
+        { src: "assets/photos/kusuriya/4.jpg", pos: "50% 70%" }
+      ]
     },
     {
       id: "todoke", title: "Kimi ni Todoke", mark: "君", kanji: "君に届け",
