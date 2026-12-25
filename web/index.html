@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Army Bomb · Para Briguitte</title>
+<meta name="description" content="Una army bomb virtual hecha con cariño para Briguitte.">
+<meta name="theme-color" content="#FFD1DC">
+<!-- Vista previa en WhatsApp: cambia TU-SITIO por la dirección final (ej: https://briguitte.netlify.app) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Army Bomb para Briguitte 💜">
+<meta property="og:description" content="Tu army bomb virtual, con todo lo que te gusta.">
+<meta property="og:image" content="https://TU-SITIO/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@1,500;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="loader" aria-hidden="true">
+  <div class="loader-inner">
+    <div class="loader-bomb"></div>
+    <p class="loader-title">Army Bomb</p>
+    <p class="loader-sub">para <em>Briguitte</em></p>
+  </div>
+</div>
+
+<div id="progress"></div>
+
+<header class="top" id="top">
+  <a class="logo" href="#hero">Briguitte <i>✦</i> Army Bomb</a>
+  <nav>
+    <a href="#universos">Universos</a>
+    <a href="#musica">Música</a>
+    <a href="#tulipanes">Tulipanes</a>
+  </nav>
+</header>
+
+<main>
+  <!-- ============ HERO: LA ARMY BOMB ============ -->
+  <section id="hero" class="hero" data-ink="#4a1630">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="giant" id="giant" aria-hidden="true"></div>
+
+    <div class="hero-head">
+      <p class="eyebrow">Lightstick virtual · hecha para <b>Briguitte</b></p>
+    </div>
+
+    <div class="bomb-wrap" id="bombWrap">
+      <svg id="bomb" viewBox="0 0 220 560" role="img" aria-label="Army Bomb">
+        <defs>
+          <radialGradient id="bulbG" cx="38%" cy="32%" r="80%">
+            <stop offset="0" stop-color="#ffffff" stop-opacity=".96"/>
+            <stop offset=".32" style="stop-color:var(--glow)"/>
+            <stop offset="1" style="stop-color:color-mix(in srgb,var(--glow) 55%,#3a0d24)"/>
+          </radialGradient>
+          <linearGradient id="metal" x1="0" x2="1">
+            <stop offset="0" stop-color="#17121a"/><stop offset=".45" stop-color="#4a424f"/><stop offset=".6" stop-color="#2a242d"/><stop offset="1" stop-color="#120e14"/>
+          </linearGradient>
+          <linearGradient id="ringG" x1="0" x2="1">
+            <stop offset="0" stop-color="#2b2530"/><stop offset=".5" stop-color="#8a8190"/><stop offset="1" stop-color="#241f29"/>
+          </linearGradient>
+          <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+          <clipPath id="bulbClip"><circle cx="110" cy="122" r="88"/></clipPath>
+        </defs>
+        <circle class="halo" cx="110" cy="122" r="128" style="fill:var(--glow)" filter="url(#soft)"/>
+        <g class="bulb">
+          <circle cx="110" cy="122" r="88" fill="url(#bulbG)"/>
+          <g clip-path="url(#bulbClip)" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="1.4">
+            <ellipse cx="110" cy="122" rx="88" ry="30"/>
+            <ellipse cx="110" cy="122" rx="30" ry="88"/>
+            <ellipse cx="110" cy="122" rx="88" ry="62" transform="rotate(45 110 122)"/>
+            <ellipse cx="110" cy="122" rx="88" ry="62" transform="rotate(-45 110 122)"/>
+            <circle cx="110" cy="122" r="56"/>
+            <circle cx="110" cy="122" r="28"/>
+          </g>
+          <ellipse cx="80" cy="82" rx="26" ry="14" fill="#fff" fill-opacity=".38" transform="rotate(-35 80 82)"/>
+        </g>
+        <rect x="42" y="204" width="136" height="24" rx="12" fill="url(#ringG)"/>
+        <path d="M72 226h76l-8 28H80z" fill="url(#metal)"/>
+        <rect x="80" y="246" width="60" height="300" rx="30" fill="url(#metal)"/>
+        <g stroke="#fff" stroke-opacity=".08" stroke-width="2">
+          <path d="M86 330h48M86 344h48M86 358h48M86 372h48M86 386h48M86 400h48"/>
+        </g>
+        <circle cx="110" cy="290" r="9" fill="#0c090e" stroke="#6b6272" stroke-width="2"/>
+        <circle class="led" cx="110" cy="290" r="3.2" style="fill:var(--glow)"/>
+        <rect x="96" y="512" width="28" height="6" rx="3" fill="#fff" fill-opacity=".1"/>
+      </svg>
+    </div>
+
+    <div class="hero-info">
+      <h1><span class="serif" id="colorName">Sakura</span></h1>
+      <p class="line" id="colorLine">pétalos al amanecer</p>
+      <p class="count"><b id="idx">01</b> / 06</p>
+    </div>
+
+    <div class="panel" id="panel">
+      <div class="swatches" id="swatches" role="list" aria-label="Colores"></div>
+
+      <div class="pills" id="modes" role="group" aria-label="Modo de luz">
+        <button data-mode="fija" class="on">Fija</button>
+        <button data-mode="suave">Suave</button>
+        <button data-mode="flash">Flash</button>
+        <button data-mode="ciclo">Ciclo</button>
+      </div>
+
+      <div class="toggles">
+        <button id="tShake" aria-pressed="false"><span>Sacudir</span><small>cambia de color</small></button>
+        <button id="tMusic" aria-pressed="false"><span>Música</span><small>baila con tu canción</small></button>
+        <button id="tTempo"><span id="tempoLabel">Tempo</span><small>toca al ritmo</small></button>
+        <button id="tBt"><span>Bluetooth</span><small>modo vinculación</small></button>
+        <button id="tVib" aria-pressed="false"><span>Vibrar</span><small>con cada beat</small></button>
+      </div>
+
+      <button class="cta" id="goLight">Encender en pantalla completa</button>
+      <p class="hint" id="hint">Toca la pantalla para cambiar de color.</p>
+    </div>
+  </section>
+
+  <!-- ============ MARQUESINA ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track" id="marquee"></div>
+  </div>
+
+  <!-- ============ UNIVERSOS ============ -->
+  <section id="universos" class="universes">
+    <div class="universes-intro">
+      <p class="eyebrow">Su mundo</p>
+      <h2>Todo lo que<br><span class="serif">le gusta a Briguitte</span></h2>
+    </div>
+    <div id="universeStack" class="stack-wrap"></div>
+  </section>
+
+  <!-- ============ SPOTIFY ============ -->
+  <section id="musica" class="spotify" data-ink="#4a1630">
+    <p class="eyebrow">Para escuchar</p>
+    <h2>Tres playlists,<br><span class="serif">cero silencio</span></h2>
+    <div class="cards" id="playlists"></div>
+    <p class="spot-note">Pon una playlist y vuelve a la bomba: activa <b>Música</b> y la luz bailará contigo. Mejor con el celular sonando por el parlante, no con audífonos.</p>
+  </section>
+
+  <!-- ============ TULIPANES ============ -->
+  <section id="tulipanes" class="tulips" data-ink="#fff4f7">
+    <div class="tulips-copy">
+      <p class="eyebrow">Un regalo más</p>
+      <h2>Tulipanes<br><span class="serif">para Briguitte</span></h2>
+      <p>Un ramo que crece, florece y se mece. Hecho letra por letra.</p>
+    </div>
+    <div class="phone">
+      <video id="tulipVideo" muted loop playsinline preload="metadata" poster="assets/tulips-poster.jpg">
+        <source src="assets/tulips.mp4" type="video/mp4">
+      </video>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" data-ink="#4a1630">
+  <p class="foot-big"><span class="serif">Borahae</span> 💜</p>
+  <p>Hecho con cariño para <b>Briguitte</b>.</p>
+  <button id="install" class="cta slim" hidden>Instalar en mi celular</button>
+  <p class="hint" id="installHint">Para instalarla: abre esta página en Chrome → menú ⋮ → “Instalar app”.</p>
+</footer>
+
+<!-- ============ PANTALLA COMPLETA (LA LUZ) ============ -->
+<div id="stage" hidden>
+  <div class="stage-bar">
+    <div class="pills small" id="stageModes">
+      <button data-mode="fija">Fija</button>
+      <button data-mode="suave">Suave</button>
+      <button data-mode="flash">Flash</button>
+      <button data-mode="ciclo">Ciclo</button>
+    </div>
+    <button id="stageClose" aria-label="Cerrar">✕</button>
+  </div>
+  <p class="stage-hint" id="stageHint">Toca para cambiar de color</p>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="vendor/lenis.min.js"></script>
+<script src="site-config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
