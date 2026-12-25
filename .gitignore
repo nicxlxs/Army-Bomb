@@ -1,0 +1,3 @@
+__pycache__/
+# videos generados (el que usa la web vive en web/assets/tulips.mp4)
+art/output/*.mp4
