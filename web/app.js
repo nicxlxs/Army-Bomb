@@ -10,12 +10,12 @@
    *  Colores de la bomba (también son los "temas" del hero)
    * ------------------------------------------------------------------ */
   const COLORS = [
-    { name: 'Sakura',    word: 'SAKURA',    line: 'pétalos al amanecer',   glow: '#FFB3C9', bg1: '#FFE3EA', bg2: '#FFB7CB', ink: '#5A1E36' },
-    { name: 'Bubblegum', word: 'BUBBLEGUM', line: 'dulce y brillante',     glow: '#FF5FA2', bg1: '#FFA3C7', bg2: '#FF6FA3', ink: '#4A0F2B' },
-    { name: 'Orchid',    word: 'ORCHID',    line: 'flor de medianoche',    glow: '#D77CE6', bg1: '#F1C7F4', bg2: '#D58CE0', ink: '#3E1448' },
-    { name: 'Peach',     word: 'PEACH',     line: 'durazno al atardecer',  glow: '#FFA08A', bg1: '#FFD6C9', bg2: '#FF9E8C', ink: '#5C2218' },
-    { name: 'Rosé',      word: 'ROSÉ',      line: 'rosa de vino',          glow: '#F08FB0', bg1: '#F8DCE6', bg2: '#E7A3BF', ink: '#4F2335' },
-    { name: 'Borahae',   word: 'BORAHAE',   line: 'morado y para siempre', glow: '#9B7BFF', bg1: '#D4C3FF', bg2: '#8E6BE0', ink: '#1F1147' }
+    { name: 'Seokjin',  word: 'SEOKJIN',  line: 'rojo · rosa intenso',        glow: '#FF4468', bg1: '#FFD6DE', bg2: '#FF7792', ink: '#4A0A1C' },
+    { name: 'Namjoon',  word: 'NAMJOON',  line: 'morado · magenta',           glow: '#A855F7', bg1: '#EBD6FF', bg2: '#B07BEF', ink: '#2A0F4A' },
+    { name: 'Jungkook', word: 'JUNGKOOK', line: 'azul',                       glow: '#3B7BFF', bg1: '#D3E2FF', bg2: '#6C97F4', ink: '#0F2350' },
+    { name: 'Taehyung', word: 'TAEHYUNG', line: 'celeste · turquesa',         glow: '#36D3E6', bg1: '#D4F7FB', bg2: '#69D2E2', ink: '#07404A' },
+    { name: 'Jimin',    word: 'JIMIN',    line: 'amarillo con toque verde',   glow: '#DDEB35', bg1: '#F8FCC8', bg2: '#D6E55F', ink: '#3A4207' },
+    { name: 'Hoseok',   word: 'HOSEOK',   line: 'verde menta',                glow: '#6FF0B4', bg1: '#D9FCEA', bg2: '#8BE3BA', ink: '#0C4A31' }
   ];
 
   const state = { color: 0, mode: 'fija', shake: false, music: false, vib: false, bpm: 0, bt: false, stage: false, heroOn: true };
@@ -46,7 +46,7 @@
   COLORS.forEach((c, i) => {
     const b = document.createElement('button');
     b.className = 'sw'; b.style.setProperty('--c', c.glow); b.setAttribute('role', 'listitem');
-    b.setAttribute('aria-label', c.name);
+    b.setAttribute('aria-label', c.name); b.title = c.name;
     b.addEventListener('click', e => setColor(i, { x: e.clientX, y: e.clientY }));
     swatches.appendChild(b);
   });
@@ -72,6 +72,7 @@
     name.textContent = c.name; name.classList.remove('swap'); void name.offsetWidth; name.classList.add('swap');
     $('#colorLine').textContent = c.line;
     setGiant(c.word);
+    if (state.stage) { const h = $('#stageHint'); h.textContent = c.name; h.style.opacity = 1; clearTimeout(h._t); h._t = setTimeout(() => (h.style.opacity = 0), 1600); }
     hero.style.setProperty('--ink', c.ink);
     document.documentElement.style.setProperty('--prog', c.glow);
     if (state.heroOn) document.documentElement.style.setProperty('--head', c.ink);
@@ -237,7 +238,7 @@
     history.pushState({ stage: 1 }, '');
     try { await stage.requestFullscreen({ navigationUI: 'hide' }); } catch (e) {}
     try { wake = await navigator.wakeLock.request('screen'); } catch (e) {}
-    const h = $('#stageHint'); h.style.opacity = 1; setTimeout(() => (h.style.opacity = 0), 3600);
+    const h = $('#stageHint'); h.textContent = 'Toca para cambiar de color'; h.style.opacity = 1; clearTimeout(h._t); h._t = setTimeout(() => (h.style.opacity = 0), 3600);
   }
   function closeStage(fromPop) {
     if (!state.stage) return;
