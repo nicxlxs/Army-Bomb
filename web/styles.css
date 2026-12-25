@@ -260,6 +260,7 @@ h1, h2 { margin: 0; font-weight: 400; }
 /* ---------- footer ---------- */
 .foot { background: linear-gradient(160deg, #ffe3ea, #ffb7cb); padding: 80px 20px calc(60px + env(safe-area-inset-bottom)); text-align: center; display: grid; gap: 12px; justify-items: center; position: relative; z-index: 3; }
 .foot p { margin: 0; }
+.foot-msg { max-width: 30ch; font-size: clamp(16px, 4.4vw, 20px); line-height: 1.5; }
 .foot-big { font-size: clamp(44px, 13vw, 90px); line-height: 1; }
 .foot .cta { --ink: #4a1630; --pillfg: #fff; }
 
