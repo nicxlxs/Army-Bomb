@@ -28,3 +28,8 @@ photos: ["assets/photos/jungkook/1.jpg", "assets/photos/jungkook/2.jpg"]
 ```
 
 Mientras `photos` esté vacío, la página muestra marcos de relleno.
+
+## Valorant
+
+Valorant es la excepción: muestra una pila por jugadora, con su nickname en el marco.
+Se configura en `players` dentro de `web/site-config.js` (nombre, agente y fotos de cada una).

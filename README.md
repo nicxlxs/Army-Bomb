@@ -46,8 +46,8 @@ Los colores de la bomba (uno por integrante) están en `COLORS`, al inicio de `w
 
 ### Antes de publicar
 
-En `web/index.html`, reemplaza `https://TU-SITIO` en `og:image` por la dirección real,
-para que WhatsApp muestre la vista previa.
+`og:image` en `web/index.html` apunta a `https://army-bomb.netlify.app`. Si cambias de dominio,
+actualízala para que WhatsApp siga mostrando la vista previa.
 
 ### Cómo funciona en el celular
 
