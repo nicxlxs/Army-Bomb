@@ -60,10 +60,15 @@ window.SITE = {
     },
     {
       id: "valorant", title: "Valorant", mark: "V", kanji: "VALORANT",
-      giant: "VALORANT", tagline: "Agentes, clutch y partidas que se alargan.",
-      chips: ["Videojuego", "Partidas"],
-      bg1: "#FF7C9C", bg2: "#1A2634", ink: "#FFF2F5", accent: "#FF4655",
-      photos: []
+      giant: "VALORANT", tagline: "Dos Killjoy, dos nicknames y torretas por todos lados.",
+      chips: ["Killjoy", "møchi#shy", "NEEA#ronea"],
+      bg1: "#FF7C9C", bg2: "#1A2634", ink: "#FFF2F5", accent: "#FFE9EF", capInk: "#1A2634",
+      photos: [],
+      /* una pila de fotos por jugadora; el nickname aparece en el marco */
+      players: [
+        { name: "møchi#shy", agent: "Killjoy", photos: ["assets/photos/valorant/mochi-1.jpg", "assets/photos/valorant/mochi-2.jpg"] },
+        { name: "NEEA#ronea", agent: "Killjoy", photos: ["assets/photos/valorant/neea-1.jpg", "assets/photos/valorant/neea-2.jpg"] }
+      ]
     }
   ]
 };

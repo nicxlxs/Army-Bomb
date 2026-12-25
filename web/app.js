@@ -282,27 +282,36 @@
   S.universes.forEach((u, i) => {
     const card = document.createElement('article');
     card.className = 'u-card'; card.id = u.id; card.dataset.ink = u.ink;
-    card.style.cssText = `--u1:${u.bg1};--u2:${u.bg2};--uink:${u.ink};--uacc:${u.accent};z-index:${i + 1}`;
-    const n = Math.max(3, Math.min(5, u.photos.length || 3));
-    const photos = Array.from({ length: n }, (_, k) => {
-      const src = u.photos[k];
-      const inner = src
-        ? `<img src="${src}" alt="${u.title}" loading="lazy" draggable="false">`
-        : `<div class="fill"><div>${u.mark}<small>${k === 0 ? 'tu foto aquí' : u.title}</small></div></div>`;
-      return `<div class="ph" data-k="${k}">${inner}</div>`;
-    }).join('');
+    card.style.cssText = `--u1:${u.bg1};--u2:${u.bg2};--uink:${u.ink};--uacc:${u.accent};--ucap:${u.capInk || u.ink};z-index:${i + 1}`;
+    // Un universo puede traer `players` (una pila de fotos por jugadora, con su nickname en el marco)
+    let stacks;
+    if (u.players) {
+      stacks = `<div class="players">${u.players.map(p => `<div class="photos">${p.photos.map((src, k) =>
+        `<div class="ph" data-k="${k}"><img src="${src}" alt="${p.name} · ${p.agent}" loading="lazy" draggable="false"><span class="cap">${p.name}</span></div>`
+      ).join('')}</div>`).join('')}</div>`;
+    } else {
+      const n = Math.max(3, Math.min(5, u.photos.length || 3));
+      const photos = Array.from({ length: n }, (_, k) => {
+        const src = u.photos[k];
+        const inner = src
+          ? `<img src="${src}" alt="${u.title}" loading="lazy" draggable="false">`
+          : `<div class="fill"><div>${u.mark}<small>${k === 0 ? 'tu foto aquí' : u.title}</small></div></div>`;
+        return `<div class="ph" data-k="${k}">${inner}</div>`;
+      }).join('');
+      stacks = `<div class="photos">${photos}</div>`;
+    }
     card.innerHTML = `
       <div class="u-giant" aria-hidden="true">${u.giant}</div>
       <div class="u-num">${String(i + 1).padStart(2, '0')} / ${String(S.universes.length).padStart(2, '0')}</div>
       <div class="u-kanji" aria-hidden="true">${u.kanji}</div>
-      <div class="photos">${photos}</div>
+      ${stacks}
       <div class="u-copy">
         <h3>${u.title}</h3>
         <p>${u.tagline}</p>
         <div class="chips">${u.chips.map(c => `<span>${c}</span>`).join('')}</div>
       </div>`;
     wrap.appendChild(card);
-    initStack($('.photos', card));
+    $$('.photos', card).forEach(initStack);
   });
 
   function initStack(box) {
