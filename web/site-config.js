@@ -10,7 +10,7 @@ window.SITE = {
   playlists: [
     { title: "Playlist 1", note: "para el día",     url: "https://open.spotify.com/playlist/69EMQ02ntZR0Np5tMqYXN2", colors: ["#FFC2D4", "#FF7FAE"] },
     { title: "Playlist 2", note: "para la noche",   url: "https://open.spotify.com/playlist/6HHLCJPptHEAjG183ertk5", colors: ["#E9B6F0", "#B77BE0"] },
-    { title: "Playlist 3", note: "para llorar bonito", url: "", colors: ["#FFD3C4", "#FF9C87"] }
+    { title: "Playlist 3", note: "para llorar bonito", url: "https://open.spotify.com/playlist/08qL3xU7ZdcTEIrNN1l0j1", colors: ["#FFD3C4", "#FF9C87"] }
   ],
 
   /* Universos. `photos` = lista de fotos (ej: "assets/photos/jungkook/1.jpg").
