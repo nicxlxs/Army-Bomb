@@ -110,9 +110,9 @@ h1, h2 { margin: 0; font-weight: 400; }
   background: rgba(255, 255, 255, .34); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
   border: 1px solid rgba(255, 255, 255, .5); display: grid; gap: 12px;
 }
-.swatches { display: flex; justify-content: center; gap: 12px; }
+.swatches { display: flex; justify-content: center; gap: min(11px, 2.6vw); }
 .sw {
-  width: 40px; height: 40px; border-radius: 50%; position: relative; transition: transform .3s var(--ease);
+  flex: 0 1 40px; min-width: 0; aspect-ratio: 1; border-radius: 50%; position: relative; transition: transform .3s var(--ease);
   background: var(--c); box-shadow: 0 6px 14px -6px var(--c), inset 0 0 0 2px rgba(255, 255, 255, .55);
 }
 .sw::after { content: ""; position: absolute; inset: -6px; border-radius: 50%; border: 2px solid var(--ink); opacity: 0; transform: scale(.8); transition: .3s var(--ease); }

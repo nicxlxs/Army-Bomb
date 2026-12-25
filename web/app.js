@@ -15,7 +15,8 @@
     { name: 'Jungkook', word: 'JUNGKOOK', line: 'azul',                       glow: '#3B7BFF', bg1: '#D3E2FF', bg2: '#6C97F4', ink: '#0F2350' },
     { name: 'Taehyung', word: 'TAEHYUNG', line: 'celeste · turquesa',         glow: '#36D3E6', bg1: '#D4F7FB', bg2: '#69D2E2', ink: '#07404A' },
     { name: 'Jimin',    word: 'JIMIN',    line: 'amarillo con toque verde',   glow: '#DDEB35', bg1: '#F8FCC8', bg2: '#D6E55F', ink: '#3A4207' },
-    { name: 'Hoseok',   word: 'HOSEOK',   line: 'verde menta',                glow: '#6FF0B4', bg1: '#D9FCEA', bg2: '#8BE3BA', ink: '#0C4A31' }
+    { name: 'Hoseok',   word: 'HOSEOK',   line: 'verde menta',                glow: '#6FF0B4', bg1: '#D9FCEA', bg2: '#8BE3BA', ink: '#0C4A31' },
+    { name: 'Yoongi',   word: 'YOONGI',   line: 'rosa claro · pastel',        glow: '#FFB3CF', bg1: '#FFF1F6', bg2: '#FFC6DB', ink: '#5A1E3A' }
   ];
 
   const state = { color: 0, mode: 'fija', shake: false, music: false, vib: false, bpm: 0, bt: false, stage: false, heroOn: true };
@@ -68,6 +69,7 @@
     if (!state.bt) { bombWrap.style.setProperty('--glow', c.glow); stage.style.setProperty('--glow', c.glow); }
     $$('.sw').forEach((b, k) => b.setAttribute('aria-current', k === i));
     $('#idx').textContent = String(i + 1).padStart(2, '0');
+    $('#total').textContent = String(COLORS.length).padStart(2, '0');
     const name = $('#colorName');
     name.textContent = c.name; name.classList.remove('swap'); void name.offsetWidth; name.classList.add('swap');
     $('#colorLine').textContent = c.line;
